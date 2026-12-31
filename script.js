@@ -22,14 +22,6 @@ document.querySelectorAll(".theme-toggle").forEach((toggle) => {
   });
 });
 
-document.querySelectorAll(".read-more-btn").forEach((button) => {
-  button.addEventListener("click", () => {
-    const entry = button.closest(".project-entry");
-    const expanded = entry.classList.toggle("expanded");
-    button.setAttribute("aria-expanded", String(expanded));
-  });
-});
-
 document.querySelectorAll("[data-current-year]").forEach((year) => {
   year.textContent = new Date().getFullYear();
 });
